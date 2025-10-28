@@ -1,0 +1,13 @@
+{
+  "problem_type": "min",
+  "w": [1, 2, 3, 1],
+  "a": [
+    [1, 2, 1, 0],
+    [0, 1, 1, 1],
+    [1, 0, 0, 1]
+  ],
+  "b": [7, 6, 2],
+  "signs": ["<=", "=", ">="],
+  "non_negative_variables": [false, false, false, false],
+  "epsilon": 1e-12
+}
